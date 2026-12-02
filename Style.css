@@ -2622,3 +2622,55 @@ body {
   margin: 0;
   padding-top: 0.35rem;
 }
+
+.articles {
+  position: relative;
+}
+.articles .section-container {
+  position: relative;
+  z-index: 2;
+}
+.articles {
+  position: relative;
+}
+.articles .section-container {
+  position: relative;
+  z-index: 2;
+}
+
+.mascot-slot {
+  position: absolute;
+  width: 170px;
+  height: 255px;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.35));
+  border: none !important;
+  background: none !important;
+}
+
+.mascot-slot img {
+  width: 150%;
+  height: 150%;
+  object-fit: contain;
+  display: block;
+}
+
+.mascot-slot--right {
+  top: -110px;
+  right: 4%;
+}
+.mascot-slot--left {
+  bottom: -80px;
+  left: 3%;
+}
+/* Same pose twice: flip this one so they face each other */
+.mascot-slot--left img {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 1150px) {
+  .mascot-slot {
+    display: none;
+  }
+}
